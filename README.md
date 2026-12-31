@@ -1,4 +1,4 @@
-# The Current Courant (English Version) v1.23.24
+# The Current Courant (English Version) v1.23.25
 <br />
 
 ## Basic Root User Deployment Guide For App Evaluation

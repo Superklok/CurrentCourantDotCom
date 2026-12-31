@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: superklok/currentcourantdotcom:0.5.21
+    image: superklok/currentcourantdotcom:0.5.22
     build: 
       context: .
       target: prod
